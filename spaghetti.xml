@@ -1,0 +1,52 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<?xml-stylesheet type="text/xsl" href="spaghetti.xsl"?>
+<recette nom="Spaghetti Bolognese" difficulte="facile" temps="45min">
+
+  <fiche_technique>
+    <titre>Spaghetti à la Bolognaise</titre>
+    <portions>4</portions>
+    <duree>45 minutes</duree>
+    <auteur>Chef Italiano</auteur>
+  </fiche_technique>
+
+  <ingredients>
+    <ingredient quantite="500g">spaghetti</ingredient>
+    <ingredient quantite="400g">viande hachée de bœuf</ingredient>
+    <ingredient quantite="1 boite">tomates pelées en conserve</ingredient>
+    <ingredient quantite="2">oignons</ingredient>
+    <ingredient quantite="3 gousses">ail</ingredient>
+    <ingredient quantite="2 cuillères">huile d'olive</ingredient>
+    <ingredient quantite="1 cuillère">concentré de tomate</ingredient>
+    <ingredient quantite="1 verre">vin rouge</ingredient>
+    <ingredient quantite="1 bouquet">herbes de Provence</ingredient>
+    <ingredient quantite="au goût">sel et poivre</ingredient>
+    <ingredient quantite="50g">parmesan râpé</ingredient>
+  </ingredients>
+
+  <preparation>
+    <phase numero="1">
+      <!-- Éplucher et émincer les oignons finement -->
+      <!-- Écraser les gousses d'ail -->
+      Éplucher et émincer les oignons. Écraser l'ail.
+    </phase>
+    <phase numero="2">
+      Faire chauffer l'huile d'olive et faire revenir les oignons et l'ail pendant 3 minutes.
+    </phase>
+    <phase numero="3">
+      Ajouter la viande hachée et faire dorer en remuant.
+    </phase>
+    <phase numero="4">
+      Verser le vin rouge, laisser réduire puis ajouter les tomates et le concentré.
+    </phase>
+    <phase numero="5">
+      Assaisonner et laisser mijoter 20 minutes à feu doux.
+    </phase>
+    <phase numero="6">
+      Cuire les spaghetti al dente selon les instructions du paquet.
+    </phase>
+    <phase numero="7">
+      Égoutter les pâtes, dresser et napper de sauce. Saupoudrer de parmesan.
+    </phase>
+  </preparation>
+
+</recette>

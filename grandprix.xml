@@ -1,0 +1,71 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<movie>
+  <title>Grand Prix</title>
+  <year>1966</year>
+  <director>John Frankenheimer</director>
+
+  <filmography Crew="production">
+    <attr name="genre">Action</attr>
+    <attr name="country">USA</attr>
+    <attr name="language">English</attr>
+    <attr name="duration">179</attr>
+  </filmography>
+
+  <cast>
+    <actor order="1">
+      <name>James Garner</name>
+      <role>Pete Aron</role>
+      <attr>leading</attr>
+    </actor>
+    <actor order="2">
+      <name>Eva Marie Saint</name>
+      <role>Louise Frederickson</role>
+      <attr>leading</attr>
+    </actor>
+    <actor order="3">
+      <name>Yves Montand</name>
+      <role>Jean-Pierre Sarti</role>
+      <attr>leading</attr>
+    </actor>
+    <actor order="4">
+      <name>Toshiro Mifune</name>
+      <role>Izo Yamura</role>
+      <attr>leading</attr>
+    </actor>
+    <actor order="5">
+      <name>Brian Bedford</name>
+      <role>Scott Stoddard</role>
+      <attr>supporting</attr>
+    </actor>
+  </cast>
+
+  <remainder>
+    <Editor order="1">
+      <name>Fredric Steinkamp</name>
+      <attr>editor</attr>
+    </Editor>
+    <Editor order="2">
+      <name>Henry Berman</name>
+      <attr>editor</attr>
+    </Editor>
+    <actor order="6">
+      <name>Bob Johnson</name>
+      <role>Journalist</role>
+      <attr>minor</attr>
+    </actor>
+  </remainder>
+
+  <miscellaneous>
+    <actor order="7">
+      <name>Bob Smith</name>
+      <role>Crew Chief</role>
+      <attr>extra</attr>
+    </actor>
+    <Composer order="1">
+      <name>Maurice Jarre</name>
+      <name>Jean Musy</name>
+      <attr>composer</attr>
+    </Composer>
+  </miscellaneous>
+
+</movie>
